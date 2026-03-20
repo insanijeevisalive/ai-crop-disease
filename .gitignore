@@ -1,0 +1,16 @@
+# Virtual environment
+venv/
+
+# Dataset
+dataset/
+
+# Models
+models/
+*.pth
+
+# Cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
